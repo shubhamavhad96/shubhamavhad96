@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Shubham</h1>
-<h3 align="center">Full-Stack & AI Systems Engineer based in Washington, DC</h3>
+<h3 align="center">Full-Stack & AI Systems Engineer based in San Francisco, CA</h3>
 
 - 🌱 Specializing in AI/ML integration, LLM-driven agents, and full-stack automation.
 
@@ -11,7 +11,7 @@
 
 - ⚡ Fun fact **I treat coding like cooking — mix the right ingredients and something amazing happens.**
 
-#### Selected Open-Source Projects
+#### Selected Personal Projects
 - **[Cerebro](https://github.com/shubhamavhad96/cerebro-memory)** — Persistent, self-correcting memory layer for AI agents (Python, ChromaDB, Ollama/Llama 3) that learns from runtime outcomes and reduces context-window bloat.
 - **[RAGGuard](https://github.com/shubhamavhad96/MyGuardian)** — Production LLM/RAG quality & safety pipeline (FastAPI, Redis, BM25) that scores faithfulness/coverage/safety and routes ALLOW / REPAIR / BLOCK before answers reach users.
 - **[VoluSync](https://github.com/shubhamavhad96/VoluSync)** — Sub-100ms real-time vision streaming pipeline for volumetric analytics using Python, Redis Streams, TypeScript/Node.js, TimescaleDB, React, and Docker.
