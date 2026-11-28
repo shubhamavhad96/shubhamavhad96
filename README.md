@@ -1,15 +1,15 @@
 <h1 align="center">Hi, I'm Shubham</h1>
-<h3 align="center">Full-Stack & AI Systems Engineer based in San Francisco, CA</h3>
+<h3 align="center">Full-Stack & AI Engineer based in San Francisco, CA</h3>
 
 - 🌱 Specializing in AI/ML integration, LLM-driven agents, and full-stack automation.
 
 - 👨‍💻 All of my projects are available at [https://portfolio-kohl-nine-56.vercel.app/](https://portfolio-kohl-nine-56.vercel.app/)
 
-- 💬 Ask me about **Full Stack Development, AI/ML projects, Cloud**
+- 💬 Ask me about **Full Stack Development, AI/ML , Cloud, Database, Agentic Systems & Generative AI**
 
 - 📫 How to reach me **shubham.avhad222@gmail.com**
 
-- ⚡ Fun fact **I treat coding like cooking — mix the right ingredients and something amazing happens.**
+- ⚡ Fun fact **I treat coding like cooking, mix the right ingredients and something amazing happens.**
 
 #### Selected Personal Projects
 - **[Cerebro](https://github.com/shubhamavhad96/cerebro-memory)** — Persistent, self-correcting memory layer for AI agents (Python, ChromaDB, Ollama/Llama 3) that learns from runtime outcomes and reduces context-window bloat.
